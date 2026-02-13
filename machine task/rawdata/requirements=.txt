@@ -1,0 +1,6 @@
+requirements:=
+used the python libraries 
+requests
+BeautifulSoup
+pandas 
+matplotlib
